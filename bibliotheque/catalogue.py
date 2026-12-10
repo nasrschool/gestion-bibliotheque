@@ -8,7 +8,7 @@ class Bibliotheque:
     for livre in self._livres:
       if livre.isbn == isbn:
         return livre
-      return None
+    return None
   def rechercher_par_auteur(self, auteur):
     return [l for l in self._livres if l.auteur.lower() == auteur.lower()]
   @property
